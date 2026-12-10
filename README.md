@@ -75,18 +75,16 @@ stack      : Next.js · Express
 
 ## Open source
 
-Contributing to cloud-native infrastructure, language runtimes, and Bitcoin tooling:
+Merged fixes across CNCF and open-source projects:
 
-| Project | Ecosystem | What I did |
+| Project | Ecosystem | Merged PR |
 |---|---|---|
-| [Microcks](https://github.com/microcks/microcks) | CNCF Incubating | Fixed StringIndexOutOfBounds crash, Keycloak token-refresh perf, logic/null-check defects |
-| [microcks-cli](https://github.com/microcks/microcks-cli) | CNCF / Microcks | Security — removed OAuth2 tokens from debug logs |
-| [Meshery](https://github.com/meshery/meshery) | CNCF / Layer5 | Repaired broken error handling in mesheryctl test suite |
-| [Chaos Mesh](https://github.com/chaos-mesh/chaos-mesh) | CNCF | Patched shell injection in IPv6 chaos experiments |
-| [Reshapr](https://github.com/michaelconan/reshapr) | Open source | Concurrency fix for virtual thread context propagation (Java) |
-| [OpenEverest](https://github.com/openeverest/openeverest) | Open source | CLI fixes, Helm cache-retry, backup API, CI/Snyk scanning |
-| [Braidpool](https://github.com/braidpool/braidpool) | Bitcoin | P2P mining pool protocol contributions |
-| [Caravan](https://github.com/caravan-bitcoin/caravan) | Bitcoin | Multisig coordination and hardware wallet signing improvements |
+| [Microcks](https://github.com/microcks/microcks) | CNCF Incubating | 3 merged fixes — StringIndexOutOfBounds crash, Keycloak token-refresh perf, null-check defect |
+| [microcks-cli](https://github.com/microcks/microcks-cli) | CNCF / Microcks | Security fix — removed OAuth2 tokens from debug logs |
+| [Meshery](https://github.com/meshery/meshery) | CNCF / Layer5 | Fixed broken error handling in `mesheryctl` test suite |
+| [Reshapr](https://github.com/reshaprio/reshapr) | Open source | Concurrency fix for virtual-thread context propagation (Java) |
+
+Also actively submitting to **[OpenEverest](https://github.com/openeverest/openeverest)** — 8 PRs covering CLI fixes, Helm cache-retry, a backup API, and CI/Snyk scanning, currently in review.
 
 <br/>
 
@@ -145,7 +143,7 @@ Contributing to cloud-native infrastructure, language runtimes, and Bitcoin tool
 
 <p align="left">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Harishrs2006&show_icons=true&theme=github_dark&hide_border=true&count_private=true&bg_color=0d1117&title_color=F5A623&icon_color=F5A623" />
-  <img height="170" src="https://streak-stats.demolab.com/?user=Harishrs2006&theme=github-dark-blue&hide_border=true&background=0d1117&ring=F5A623&fire=F5A623&currStreakLabel=F5A623" />
+  <img height="195" src="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/streak-stats.svg" />
 </p>
 
 <p align="left">
