@@ -24,6 +24,9 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
+      - name: Fix dist ownership left by the Dockerized snake action
+        run: sudo chown -R "$(id -u):$(id -g)" dist
+
       - name: Generate streak stats (self-hosted, no third-party cache)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
