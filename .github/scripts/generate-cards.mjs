@@ -35,8 +35,8 @@ const data = await gql(
   }`,
   {
     login,
-    merged: `is:pr is:public is:merged author:${login} -user:${login} -user:NETIZEN-11`,
-    all: `is:pr is:public author:${login} -user:${login} -user:NETIZEN-11`,
+    merged: `is:pr is:public is:merged author:${login} -user:${login} -user:NETIZEN-11 -user:NETIZEN-11`,
+    all: `is:pr is:public author:${login} -user:${login} -user:NETIZEN-11 -user:NETIZEN-11`,
   },
 );
 
