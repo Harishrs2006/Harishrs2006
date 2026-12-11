@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" role="img" aria-label="Harish R S. Founder of Sthiva, full-stack engineer, open source contributor." font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#F5A623" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#F5A623" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="860" height="260" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .line { opacity: 0; animation: cycle 12s infinite; }
+    .l2 { animation-delay: 4s; }
+    .l3 { animation-delay: 8s; }
+    @keyframes cycle { 0% { opacity: 0 } 4% { opacity: 1 } 29% { opacity: 1 } 33% { opacity: 0 } 100% { opacity: 0 } }
+    .block { animation: drop .7s ease-out backwards; }
+    .b2 { animation-delay: .15s } .b3 { animation-delay: .3s } .b4 { animation-delay: .45s } .b5 { animation-delay: .6s } .b6 { animation-delay: .75s }
+    @keyframes drop { from { opacity: 0; transform: translateY(-40px) } to { opacity: 1; transform: translateY(0) } }
+    @media (prefers-reduced-motion: reduce) { .line, .block { animation: none } .l1 { opacity: 1 } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="860" height="260" fill="#0d1117"/>
+    <rect width="860" height="260" fill="url(#grid)"/>
+    <rect width="860" height="260" fill="url(#glow)"/>
+    <rect y="254" width="860" height="6" fill="#F5A623"/>
+  </g>
+  <text x="48" y="72" font-size="15" font-weight="700" letter-spacing="4" fill="#F5A623">FOUNDER &#183; ENGINEER &#183; OPEN SOURCE</text>
+  <text x="44" y="138" font-size="62" font-weight="800" fill="#ffffff">Harish R S</text>
+  <g font-size="22" fill="#c9d1d9">
+    <text class="line l1" x="48" y="184">Building Sthiva, construction materials for Karnataka</text>
+    <text class="line l2" x="48" y="184">Merging fixes into cloud native projects</text>
+    <text class="line l3" x="48" y="184">Shipping from database schema to phone screen</text>
+  </g>
+  <text x="48" y="224" font-size="14" fill="#8b949e">TypeScript &#183; Next.js &#183; React Native &#183; Node.js &#183; Go &#183; Java &#183; Python</text>
+  <g>
+    <rect class="block b1" x="640" y="170" width="54" height="40" rx="5" fill="#F5A623"/>
+    <rect class="block b2" x="700" y="170" width="54" height="40" rx="5" fill="#F5A623" fill-opacity="0.75"/>
+    <rect class="block b3" x="760" y="170" width="54" height="40" rx="5" fill="#F5A623" fill-opacity="0.5"/>
+    <rect class="block b4" x="670" y="124" width="54" height="40" rx="5" fill="#F5A623" fill-opacity="0.85"/>
+    <rect class="block b5" x="730" y="124" width="54" height="40" rx="5" fill="#F5A623" fill-opacity="0.6"/>
+    <rect class="block b6" x="700" y="78" width="54" height="40" rx="5" fill="#F5A623"/>
+  </g>
+</svg>

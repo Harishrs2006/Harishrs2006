@@ -2,7 +2,7 @@ name: Generate profile assets
 
 on:
   schedule:
-    - cron: "0 2,14 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -27,11 +27,11 @@ jobs:
       - name: Fix dist ownership left by the Dockerized snake action
         run: sudo chown -R "$(id -u):$(id -g)" dist
 
-      - name: Generate streak stats (self-hosted, no third-party cache)
+      - name: Generate profile cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_LOGIN: Harishrs2006
-        run: node .github/scripts/generate-streak-svg.mjs
+        run: node .github/scripts/generate-cards.mjs
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

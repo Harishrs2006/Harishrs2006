@@ -1,0 +1,13 @@
+# Session log
+
+## CURRENT STATE
+Profile README rebuilt. Banner is `assets/hero.svg`; stats, activity and language cards are
+generated every 6 hours by `.github/workflows/profile-assets.yml` into the `output` branch.
+
+## NEXT STEPS
+- Check the profile page renders correctly.
+- Open-source table is hand written: add new merged PRs to it.
+
+## Log
+- 2026-12-11 IST: replaced dead third-party stats images with self-generated cards, new banner,
+  added BitLens, verified every merged PR in the table.

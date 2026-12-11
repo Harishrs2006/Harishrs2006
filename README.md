@@ -1,178 +1,109 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F5A623,0d1117&height=190&section=header&text=Harish%20R%20S&fontSize=52&fontAlignY=38&fontColor=ffffff&animation=fadeIn&desc=Founder%20%C2%B7%20Full-Stack%20Engineer%20%C2%B7%20CNCF%20Contributor&descAlignY=58&descSize=17&descColor=F5A623" width="100%" />
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&pause=900&color=F5A623&center=true&vCenter=true&repeat=true&width=580&height=55&lines=Founder+%40+Sthiva+%E2%80%94+live+in+Karnataka+%F0%9F%87%AE%F0%9F%87%B3;CNCF+open+source+contributor;Building+for+real+markets+%E2%80%94+not+just+demos;Full-stack%3A+Mobile+%2B+Backend+%2B+Infra" alt="Typing SVG" />
+<img src="assets/hero.svg" width="100%" alt="Harish R S: founder of Sthiva, full-stack engineer, open source contributor" />
 
 <br/>
 
-<a href="https://sthiva.com"><img src="https://img.shields.io/badge/sthiva.com-LIVE-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://harishrs2006.github.io"><img src="https://img.shields.io/badge/Portfolio-F5A623?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
-<a href="https://www.linkedin.com/in/harish-rs-300b68376/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:harishrs21082006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Harishrs2006&style=flat-square&color=F5A623&label=Profile+Views" />
+<a href="https://sthiva.com"><img src="https://img.shields.io/badge/sthiva.com-LIVE-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sthiva" /></a>
+<a href="https://harishrs2006.github.io"><img src="https://img.shields.io/badge/Portfolio-F5A623?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/harish-rs-300b68376/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:harishrs21082006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
-<br/>
+I'm a 2nd year CSE student at Polaris School of Technology, Bengaluru. I run **[Sthiva](https://sthiva.com)**, a live construction materials marketplace, and I fix bugs in open source projects that other people run in production.
 
----
+<div align="center">
+<img src="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/stats.svg" width="100%" alt="GitHub contribution and pull request totals" />
+</div>
 
-## About
-
-I design and ship production software for real markets — from database schema to app in someone's hand. Right now I'm running **[Sthiva](https://sthiva.com)**, a live B2B construction materials marketplace in Karnataka, and contributing to cloud-native projects across the CNCF ecosystem.
-
-- **Founder & sole engineer** on Sthiva — 3 mobile apps, 3 web portals, 1 TypeScript API, live in Karnataka
-- **CNCF contributor** — merged fixes in Microcks, Meshery, Chaos Mesh, Reshapr, and more
-- **Stack** — TypeScript, React Native, Next.js, Node.js, Flutter, Python, Go, Java
-- 2nd year B.Tech CSE · Polaris School of Technology · Bengaluru
-
-<br/>
-
----
-
-## Sthiva — Live in production
+## What I've built
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="50%" valign="top">
 
-### [sthiva.com](https://sthiva.com)
-B2B marketplace connecting construction material buyers, suppliers, and delivery partners across Karnataka. Built end-to-end as a solo engineer.
+### 🏗️ [Sthiva](https://sthiva.com)
+**Construction materials marketplace for Karnataka**
 
-[![CI](https://github.com/Harishrs2006/sthiva/actions/workflows/ci.yml/badge.svg)](https://github.com/Harishrs2006/sthiva/actions/workflows/ci.yml)
+Buyers, suppliers and delivery partners on one platform. I'm the founder and I build it end to end.
 
-- **API:** Node.js · Express · TypeScript · MongoDB Atlas · Zod
-- **Web:** 3 Next.js apps (shop, supplier portal, ops console) in one monorepo
-- **Mobile:** 1 Expo codebase → 3 Android apps (buyer, supplier, driver)
-- **Auth:** Firebase phone OTP + Google OAuth
-- **Infra:** Vercel · Render · Cloudflare DNS · CI on every PR
+- [Shop](https://sthiva.com) and [supplier portal](https://seller.sthiva.com), plus an ops console
+- Express + TypeScript API on MongoDB Atlas
+- Mobile apps in React Native (Expo)
+- Phone OTP and Google sign-in, CI on every PR
+
+`Next.js` `Express` `MongoDB` `Expo`
 
 </td>
-<td width="42%" valign="top">
+<td width="50%" valign="top">
 
-```text
-status     : live in production
-market     : Karnataka, India
-shop       : sthiva.com
-supplier   : seller.sthiva.com
-api        : api.sthiva.com
-stack      : Next.js · Express
-             MongoDB Atlas · Expo
-             TypeScript · Zod
-```
+### 🔍 [BitLens](https://github.com/Harishrs2006/bitlens)
+**See inside every Bitcoin transaction** · [try it live](https://bitlens-sthiva.vercel.app)
+
+Paste a transaction ID and see where the coins came from, where they went and what the miner earned.
+
+- Interactive flow diagram, beginner and advanced modes
+- Exact satoshi accounting with `bigint`
+- Live confirmations, provider failover
+- Unit, end-to-end and accessibility tests in CI
+
+`Next.js` `TypeScript` `Vitest` `Playwright`
 
 </td>
 </tr>
 </table>
 
-<br/>
+## Open source: merged
 
----
-
-## Open source
-
-Merged fixes across CNCF and open-source projects:
-
-| Project | Ecosystem | Merged PR |
+| Project | What I fixed | PR |
 |---|---|---|
-| [Microcks](https://github.com/microcks/microcks) | CNCF Incubating | 3 merged fixes — StringIndexOutOfBounds crash, Keycloak token-refresh perf, null-check defect |
-| [microcks-cli](https://github.com/microcks/microcks-cli) | CNCF / Microcks | Security fix — removed OAuth2 tokens from debug logs |
-| [Meshery](https://github.com/meshery/meshery) | CNCF / Layer5 | Fixed broken error handling in `mesheryctl` test suite |
-| [Reshapr](https://github.com/reshaprio/reshapr) | Open source | Concurrency fix for virtual-thread context propagation (Java) |
+| **Perses** · CNCF | Stopped plugin validation errors leaking server file paths | [#4836](https://github.com/perses/perses/pull/4836) |
+| **Microcks** · CNCF | Crash in HAR import for URLs without a file extension | [#2158](https://github.com/microcks/microcks/pull/2158) |
+| **Microcks** · CNCF | Missing null check on resource payloads | [#2163](https://github.com/microcks/microcks/pull/2163) |
+| **Microcks** · CNCF | Needless UI re-rendering on every Keycloak token refresh | [#2166](https://github.com/microcks/microcks/pull/2166) |
+| **Microcks** · CNCF | Loop that stopped early instead of skipping one item | [#2189](https://github.com/microcks/microcks/pull/2189) |
+| **microcks-cli** · CNCF | Security: OAuth2 access and refresh tokens printed to logs | [#405](https://github.com/microcks/microcks-cli/pull/405) |
+| **Meshery** · CNCF | Broken error handling that let a CLI test pass wrongly | [#19853](https://github.com/meshery/meshery/pull/19853) |
+| **Reshapr** | Request context lost across Java virtual threads | [#194](https://github.com/reshaprio/reshapr/pull/194) |
 
-Also actively submitting to **[OpenEverest](https://github.com/openeverest/openeverest)** — 8 PRs covering CLI fixes, Helm cache-retry, a backup API, and CI/Snyk scanning, currently in review.
+**In review now:** [OpenEverest](https://github.com/openeverest/openeverest/pulls/Harishrs2006) · [sktime](https://github.com/sktime/sktime/pulls/Harishrs2006) · [Open Cluster Management](https://github.com/open-cluster-management-io/ocm/pulls/Harishrs2006) · [BookBrainz](https://github.com/metabrainz/bookbrainz-site/pulls/Harishrs2006)
 
+## Toolbox
+
+<p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
 <br/>
-
----
-
-## Tech stack
-
-**Languages**
-<p>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-</p>
-
-**Mobile & Frontend**
-<p>
-<img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-</p>
-
-**Backend & Data**
-<p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" />
-</p>
-
-**Infra & Platform**
-<p>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
-</p>
-
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
 <br/>
-
----
-
-## GitHub stats
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Harishrs2006&show_icons=true&theme=github_dark&hide_border=true&count_private=true&bg_color=0d1117&title_color=F5A623&icon_color=F5A623" />
-  <img height="195" src="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/streak-stats.svg" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harishrs2006&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=F5A623" />
-</p>
+## Activity
 
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harishrs2006&theme=github-compact&hide_border=true&bg_color=0d1117&color=3fb950&line=3fb950&point=ffffff" width="100%" />
-</p>
+<img src="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/activity.svg" width="100%" alt="Weekly activity over the last year" />
 
-<br/>
-
----
-
-## Contribution graph
+<img src="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/languages.svg" width="100%" alt="Most used languages" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/github-contribution-grid-snake.svg" />
 </picture>
-
-<br/>
-<br/>
 
 <div align="center">
 
-**Bengaluru, India** · Open to internship opportunities · Building for the next billion
+**Bengaluru, India** · Open to internships
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117,F5A623&height=120&section=footer" width="100%" />
