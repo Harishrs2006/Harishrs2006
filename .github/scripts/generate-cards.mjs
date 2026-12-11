@@ -134,6 +134,7 @@ const activity = card(
 const sizes = new Map();
 for (const repo of data.user.repositories.nodes)
   for (const { size, node } of repo.languages.edges) {
+    if (["HTML", "CSS", "PowerShell"].includes(node.name)) continue;
     const prev = sizes.get(node.name) || { size: 0, color: node.color || "#8b949e" };
     sizes.set(node.name, { ...prev, size: prev.size + size });
   }
@@ -160,7 +161,7 @@ const legend = top
 const languages = card(
   860,
   112,
-  text(28, 34, 15, "#e6edf3", "Languages in my public repositories", 'font-weight="600"') +
+  text(28, 34, 15, "#e6edf3", "Programming languages in my public repositories", 'font-weight="600"') +
     segments +
     legend,
   "Most used languages",
