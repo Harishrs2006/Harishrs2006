@@ -11,7 +11,7 @@
 
 </div>
 
-I'm a 2nd year CSE student at Polaris School of Technology, Bengaluru. I run **[Sthiva](https://sthiva.com)**, a live construction materials marketplace, and I fix bugs in open source projects that other people run in production.
+I build and run **[Sthiva](https://sthiva.com)**, a live construction materials marketplace, and I contribute fixes to open source and CNCF projects.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/stats.svg" width="100%" alt="GitHub contribution and pull request totals" />
@@ -54,20 +54,9 @@ Paste a transaction ID and see where the coins came from, where they went and wh
 </tr>
 </table>
 
-## Open source: merged
+## Open source
 
-| Project | What I fixed | PR |
-|---|---|---|
-| **Perses** · CNCF | Stopped plugin validation errors leaking server file paths | [#4836](https://github.com/perses/perses/pull/4836) |
-| **Microcks** · CNCF | Crash in HAR import for URLs without a file extension | [#2158](https://github.com/microcks/microcks/pull/2158) |
-| **Microcks** · CNCF | Missing null check on resource payloads | [#2163](https://github.com/microcks/microcks/pull/2163) |
-| **Microcks** · CNCF | Needless UI re-rendering on every Keycloak token refresh | [#2166](https://github.com/microcks/microcks/pull/2166) |
-| **Microcks** · CNCF | Loop that stopped early instead of skipping one item | [#2189](https://github.com/microcks/microcks/pull/2189) |
-| **microcks-cli** · CNCF | Security: OAuth2 access and refresh tokens printed to logs | [#405](https://github.com/microcks/microcks-cli/pull/405) |
-| **Meshery** · CNCF | Broken error handling that let a CLI test pass wrongly | [#19853](https://github.com/meshery/meshery/pull/19853) |
-| **Reshapr** | Request context lost across Java virtual threads | [#194](https://github.com/reshaprio/reshapr/pull/194) |
-
-**In review now:** [OpenEverest](https://github.com/openeverest/openeverest/pulls/Harishrs2006) · [sktime](https://github.com/sktime/sktime/pulls/Harishrs2006) · [Open Cluster Management](https://github.com/open-cluster-management-io/ocm/pulls/Harishrs2006) · [BookBrainz](https://github.com/metabrainz/bookbrainz-site/pulls/Harishrs2006)
+Contributor to open source and **CNCF** cloud native projects: bug fixes, security hardening and CI improvements.
 
 ## Toolbox
 
@@ -104,6 +93,6 @@ Paste a transaction ID and see where the coins came from, where they went and wh
 
 <div align="center">
 
-**Bengaluru, India** · Open to internships
+**Bengaluru, India**
 
 </div>

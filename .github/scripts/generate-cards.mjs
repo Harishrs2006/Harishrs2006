@@ -18,7 +18,7 @@ async function gql(query, variables) {
 }
 
 const data = await gql(
-  `query ($login: String!, $merged: String!, $all: String!) {
+  `query ($login: String!) {
     user(login: $login) {
       contributionsCollection {
         contributionCalendar {
@@ -30,14 +30,8 @@ const data = await gql(
         nodes { languages(first: 10) { edges { size node { name color } } } }
       }
     }
-    merged: search(query: $merged, type: ISSUE) { issueCount }
-    all: search(query: $all, type: ISSUE) { issueCount }
   }`,
-  {
-    login,
-    merged: `is:pr is:public is:merged author:${login} -user:${login} -repo:NETIZEN-11/ARTEF`,
-    all: `is:pr is:public author:${login} -user:${login} -repo:NETIZEN-11/ARTEF`,
-  },
+  { login },
 );
 
 const calendar = data.user.contributionsCollection.contributionCalendar;
@@ -72,19 +66,18 @@ const text = (x, y, size, fill, value, extra = "") =>
 // Headline numbers
 const tiles = [
   [calendar.totalContributions, "Contributions", "last 12 months"],
-  [data.merged.issueCount, "Merged PRs", "in other people's projects"],
-  [data.all.issueCount, "Pull requests", "sent to open source"],
-  [longest, "Longest streak", current > 1 ? `current: ${current} days` : "days in a row"],
+  [current, "Current streak", "days in a row"],
+  [longest, "Longest streak", "days in a row"],
 ];
 const stats = card(
   860,
   140,
   tiles
     .map(([n, label, sub], k) => {
-      const x = 107.5 + k * 215;
+      const x = 143.33 + k * 286.67;
       const mid = 'text-anchor="middle"';
       return (
-        (k ? `<line x1="${k * 215}" y1="28" x2="${k * 215}" y2="112" stroke="#30363d"/>` : "") +
+        (k ? `<line x1="${k * 286.67}" y1="28" x2="${k * 286.67}" y2="112" stroke="#30363d"/>` : "") +
         text(x, 62, 38, AMBER, n, `${mid} font-weight="800"`) +
         text(x, 91, 15, "#e6edf3", label, `${mid} font-weight="600"`) +
         text(x, 112, 12, "#8b949e", sub, mid)
@@ -171,4 +164,4 @@ fs.mkdirSync("dist", { recursive: true });
 fs.writeFileSync("dist/stats.svg", stats);
 fs.writeFileSync("dist/activity.svg", activity);
 fs.writeFileSync("dist/languages.svg", languages);
-console.log({ total: calendar.totalContributions, current, longest, merged: data.merged.issueCount, prs: data.all.issueCount });
+console.log({ total: calendar.totalContributions, current, longest });
