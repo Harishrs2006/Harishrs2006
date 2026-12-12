@@ -11,3 +11,4 @@ generated every 6 hours by `.github/workflows/profile-assets.yml` into the `outp
 ## Log
 - 2026-12-11 IST: replaced dead third-party stats images with self-generated cards, new banner,
   added BitLens, verified every merged PR in the table.
+- 2026-12-12 IST: added About me, Experience and a verified merged PR table, matching the new portfolio order.

@@ -11,13 +11,36 @@
 
 </div>
 
-I build and run **[Sthiva](https://sthiva.com)**, a live construction materials marketplace, and I contribute fixes to open source and CNCF projects.
+## About me
+
+```ts
+const harish = {
+  role: "Founder of Sthiva, full-stack engineer",
+  education: "B.Tech CSE, Polaris School of Technology (2025 to 2029)",
+  location: "Bengaluru, India",
+  building: ["Sthiva", "BitLens"],
+  contributing: ["Perses", "Microcks", "Meshery", "Reshapr"],
+  learning: ["Go", "Kubernetes"],
+  lookingFor: "Internships",
+};
+```
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/stats.svg" width="100%" alt="GitHub contribution and pull request totals" />
 </div>
 
-## What I've built
+## Experience
+
+<details open>
+<summary><b>Founder and engineer, Sthiva</b> (2026 to present)</summary>
+
+- Built the shop, supplier portal and operations console in a Next.js monorepo
+- Built the Express and TypeScript API on MongoDB Atlas, with phone OTP and Google sign-in
+- Set up CI on every pull request, with Vercel, Render and Cloudflare in production
+
+</details>
+
+## Featured projects
 
 <table>
 <tr>
@@ -56,7 +79,18 @@ Paste a transaction ID and see where the coins came from, where they went and wh
 
 ## Open source
 
-Contributor to open source and **CNCF** cloud native projects: bug fixes, security hardening and CI improvements.
+Merged pull requests:
+
+| Project | Change | PR |
+|:--|:--|:--|
+| Perses | Removed server file paths from plugin validation errors | [#4836](https://github.com/perses/perses/pull/4836) |
+| Microcks | Fixed an early loop exit when collecting request and response pairs | [#2189](https://github.com/microcks/microcks/pull/2189) |
+| Microcks | Avoided needless change detection during token refresh | [#2166](https://github.com/microcks/microcks/pull/2166) |
+| Microcks | Added a null check for generic resource payloads | [#2163](https://github.com/microcks/microcks/pull/2163) |
+| Microcks | Fixed a crash when importing URLs without a file extension | [#2158](https://github.com/microcks/microcks/pull/2158) |
+| Microcks CLI | Security: stopped logging OAuth2 tokens | [#405](https://github.com/microcks/microcks-cli/pull/405) |
+| Meshery | Fixed broken error handling in a mesheryctl test | [#19853](https://github.com/meshery/meshery/pull/19853) |
+| Reshapr | Fixed request-scoped values being read on a virtual thread | [#194](https://github.com/reshaprio/reshapr/pull/194) |
 
 ## Toolbox
 
