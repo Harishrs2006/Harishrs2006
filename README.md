@@ -12,20 +12,18 @@ I design, build and operate production software, and I fix hard bugs in open sou
 - Built the Express and TypeScript API on MongoDB Atlas, with phone OTP and Google sign-in
 - Own deployment and operations: Vercel, Render and Cloudflare, with CI on every pull request
 
-## Selected work
+## Sthiva
 
-### [Sthiva](https://sthiva.com)
-A construction materials marketplace connecting buyers, suppliers and delivery partners. I own it end to end: architecture, implementation, deployment and operations.
+[**sthiva.com**](https://sthiva.com) is a construction materials marketplace connecting buyers, suppliers and delivery partners. I own all of it: architecture, implementation, deployment and operations.
 
-`TypeScript` `Next.js` `Express` `MongoDB` `React Native`
-
-### [BitLens](https://github.com/Harishrs2006/bitlens) · [live demo](https://bitlens-sthiva.vercel.app)
-An explorer that shows where the coins in a Bitcoin transaction came from, where they went and what the miner was paid.
-
-- Exact accounting in integer satoshis, never floating point
-- Raw transaction hex with an in-browser TXID integrity check
-- Provider failover, strict CSP, input validation and rate limiting
-- Unit, component and Playwright end-to-end tests, automated accessibility checks, CI on every push
+| Part | What it is | Built with |
+|:--|:--|:--|
+| [Storefront](https://sthiva.com) | Where buyers browse materials and place orders | Next.js, TypeScript |
+| [Supplier portal](https://seller.sthiva.com) | Where suppliers manage listings and orders | Next.js, TypeScript |
+| Operations console | Internal tools for running the marketplace | Next.js, TypeScript |
+| API | Orders, catalogue, accounts and payments logic | Node.js, Express, MongoDB, Zod |
+| Mobile apps | Apps for buyers, suppliers and delivery partners | React Native (Expo) |
+| Platform | Phone OTP and Google sign-in, CI on every pull request, production hosting | Vercel, Render, Cloudflare, GitHub Actions |
 
 ## Open source
 
