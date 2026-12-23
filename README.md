@@ -29,18 +29,18 @@ An explorer that shows where the coins in a Bitcoin transaction came from, where
 
 ## Open source
 
-Merged pull requests in open source and CNCF projects:
+Merged pull requests in open source and CNCF projects. Each one links to the full change.
 
-| Project | Change | PR |
-|:--|:--|:--|
-| Perses | Removed server file paths from plugin validation errors | [#4836](https://github.com/perses/perses/pull/4836) |
-| Microcks | Fixed an early loop exit when collecting request and response pairs | [#2189](https://github.com/microcks/microcks/pull/2189) |
-| Microcks | Avoided needless change detection during token refresh | [#2166](https://github.com/microcks/microcks/pull/2166) |
-| Microcks | Added a null check for generic resource payloads | [#2163](https://github.com/microcks/microcks/pull/2163) |
-| Microcks | Fixed a crash when importing URLs without a file extension | [#2158](https://github.com/microcks/microcks/pull/2158) |
-| Microcks CLI | Security: stopped logging OAuth2 tokens | [#405](https://github.com/microcks/microcks-cli/pull/405) |
-| Meshery | Fixed broken error handling in a mesheryctl test | [#19853](https://github.com/meshery/meshery/pull/19853) |
-| Reshapr | Fixed request-scoped values being read on a virtual thread | [#194](https://github.com/reshaprio/reshapr/pull/194) |
+| Change | |
+|:--|:--|
+| Removed server file paths from plugin validation errors | [View](https://github.com/perses/perses/pull/4836) |
+| Fixed an early loop exit when collecting request and response pairs | [View](https://github.com/microcks/microcks/pull/2189) |
+| Avoided needless change detection during token refresh | [View](https://github.com/microcks/microcks/pull/2166) |
+| Added a null check for generic resource payloads | [View](https://github.com/microcks/microcks/pull/2163) |
+| Fixed a crash when importing URLs without a file extension | [View](https://github.com/microcks/microcks/pull/2158) |
+| Security: stopped logging OAuth2 tokens | [View](https://github.com/microcks/microcks-cli/pull/405) |
+| Fixed broken error handling in a CLI test | [View](https://github.com/meshery/meshery/pull/19853) |
+| Fixed request-scoped values being read on a virtual thread | [View](https://github.com/reshaprio/reshapr/pull/194) |
 
 ## Activity
 

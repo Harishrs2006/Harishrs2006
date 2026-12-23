@@ -13,3 +13,4 @@ generated every 6 hours by `.github/workflows/profile-assets.yml` into the `outp
   added BitLens, verified every merged PR in the table.
 - 2026-12-12 IST: added About me, Experience and a verified merged PR table, matching the new portfolio order.
 - 2026-12-24 IST: professional rewrite, email-only contact, removed education and snake.
+- 2026-12-24 IST: open source table no longer shows organisation names.
