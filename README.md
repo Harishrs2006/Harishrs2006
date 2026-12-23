@@ -25,20 +25,52 @@ I design, build and operate production software, and I fix hard bugs in open sou
 | Mobile apps | Apps for buyers, suppliers and delivery partners | React Native (Expo) |
 | Platform | Phone OTP and Google sign-in, CI on every pull request, production hosting | Vercel, Render, Cloudflare, GitHub Actions |
 
-## Open source
+## Open source: bugs I hunt down
 
-Merged pull requests in open source and CNCF projects. Each one links to the full change.
+I read unfamiliar production code, find what is actually wrong and fix it at the root. These are real defects I found and fixed in widely used open source and CNCF infrastructure projects.
 
-| Change | |
-|:--|:--|
-| Removed server file paths from plugin validation errors | [View](https://github.com/perses/perses/pull/4836) |
-| Fixed an early loop exit when collecting request and response pairs | [View](https://github.com/microcks/microcks/pull/2189) |
-| Avoided needless change detection during token refresh | [View](https://github.com/microcks/microcks/pull/2166) |
-| Added a null check for generic resource payloads | [View](https://github.com/microcks/microcks/pull/2163) |
-| Fixed a crash when importing URLs without a file extension | [View](https://github.com/microcks/microcks/pull/2158) |
-| Security: stopped logging OAuth2 tokens | [View](https://github.com/microcks/microcks-cli/pull/405) |
-| Fixed broken error handling in a CLI test | [View](https://github.com/meshery/meshery/pull/19853) |
-| Fixed request-scoped values being read on a virtual thread | [View](https://github.com/reshaprio/reshapr/pull/194) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🔐 Security**
+
+A CLI printed OAuth2 access and refresh tokens into its logs. Another service leaked server file paths inside validation errors.
+
+*Fix:* stopped logging credentials, and returned safe errors that tell the user what is wrong without exposing the server.
+
+</td>
+<td width="50%" valign="top">
+
+**🧵 Concurrency**
+
+Request-scoped values were read on a virtual thread after the request context was gone, so audit events could lose their data.
+
+*Fix:* captured the values before handing work to the new thread.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**💥 Reliability**
+
+An importer crashed on URLs without a file extension. A loop used `break` where it needed `continue` and silently dropped valid items. A missing null check broke a request.
+
+*Fix:* handled the edge cases and covered them with tests.
+
+</td>
+<td width="50%" valign="top">
+
+**⚡ Performance and tests**
+
+A token refresh triggered UI change detection across the whole app each time. A test swallowed its own errors, so it passed when it should have failed.
+
+*Fix:* moved the refresh out of the render cycle, and made the test fail loudly.
+
+</td>
+</tr>
+</table>
 
 ## Activity
 

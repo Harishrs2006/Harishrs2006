@@ -15,3 +15,4 @@ generated every 6 hours by `.github/workflows/profile-assets.yml` into the `outp
 - 2026-12-24 IST: professional rewrite, email-only contact, removed education and snake.
 - 2026-12-24 IST: open source table no longer shows organisation names.
 - 2026-12-24 IST: Sthiva is the only project shown, with all its parts; BitLens removed.
+- 2026-12-24 IST: open source table replaced with bug themes, no names or links.
