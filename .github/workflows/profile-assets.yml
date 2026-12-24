@@ -19,7 +19,7 @@ jobs:
       - name: Generate profile cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_LOGIN: Harishrs2006
+          GH_LOGIN: harish-r-s
         run: node .github/scripts/generate-cards.mjs
 
       - name: Push to output branch

@@ -3,7 +3,7 @@
 import fs from "node:fs";
 
 const token = process.env.GITHUB_TOKEN;
-const login = process.env.GH_LOGIN || "Harishrs2006";
+const login = process.env.GH_LOGIN || "harish-r-s";
 
 async function gql(query, variables) {
   const res = await fetch("https://api.github.com/graphql", {

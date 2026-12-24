@@ -2,7 +2,7 @@
 
 I design, build and operate production software, and I fix hard bugs in open source infrastructure projects. I care about correctness, security and code that is easy to maintain.
 
-<img src="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/stats.svg" width="100%" alt="Contributions and streaks" />
+<img src="https://raw.githubusercontent.com/harish-r-s/harish-r-s/output/stats.svg" width="100%" alt="Contributions and streaks" />
 
 ## Experience
 
@@ -74,9 +74,9 @@ A token refresh triggered UI change detection across the whole app each time. A 
 
 ## Activity
 
-<img src="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/activity.svg" width="100%" alt="Weekly activity over the last year" />
+<img src="https://raw.githubusercontent.com/harish-r-s/harish-r-s/output/activity.svg" width="100%" alt="Weekly activity over the last year" />
 
-<img src="https://raw.githubusercontent.com/Harishrs2006/Harishrs2006/output/languages.svg" width="100%" alt="Programming languages used" />
+<img src="https://raw.githubusercontent.com/harish-r-s/harish-r-s/output/languages.svg" width="100%" alt="Programming languages used" />
 
 ## Stack
 
